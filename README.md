@@ -1,10 +1,10 @@
 # Odeon Liverpool Screening Monitor
 
-Polls Odeon's showtime API for **16 December 2026** at:
+Polls Odeon's showtime API for **26 December 2026** at:
 
 - Liverpool One (site ID 171)
 
-The GitHub Actions workflow requests a run every five minutes from 23 November until 12 December 2026 (the script exits after 12 December). GitHub may delay scheduled jobs, so five minutes is the requested cadence, not a guaranteed execution time.
+The GitHub Actions workflow requests a run every five minutes from 23 November until 27 December 2026 (the script exits after 27 December). GitHub may delay scheduled jobs, so five minutes is the requested cadence, not a guaranteed execution time.
 
 ## Setup
 
