@@ -107,7 +107,7 @@ def notify(topic, title, message):
 
 
 def main():
-    if datetime.now(timezone.utc).date() > date(2026, 12, 12):
+    if datetime.now(timezone.utc).date() > date(2026, 12, 27):
         print("Monitoring period has ended.")
         return
 
