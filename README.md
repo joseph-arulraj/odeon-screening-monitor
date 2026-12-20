@@ -1,4 +1,4 @@
-# Odeon Screening Monitor
+# Odeon Liverpool Screening Monitor
 
 Polls Odeon's showtime API for **16 December 2026** at:
 
