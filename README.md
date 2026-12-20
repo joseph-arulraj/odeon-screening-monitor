@@ -2,8 +2,7 @@
 
 Polls Odeon's showtime API for **16 December 2026** at:
 
-- London West End (site ID 155)
-- London Leicester Square (site ID 153)
+- Liverpool One (site ID 171)
 
 The GitHub Actions workflow requests a run every five minutes from 23 November until 12 December 2026 (the script exits after 12 December). GitHub may delay scheduled jobs, so five minutes is the requested cadence, not a guaranteed execution time.
 
