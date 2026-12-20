@@ -10,7 +10,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-SHOW_DATE = "2026-12-16"
+SHOW_DATE = "2026-12-26"
 SITES = {"171": "Liverpool One"}
 STATE_PATH = Path("state.json")
 BASE = "https://vwc.odeon.co.uk/WSVistaWebClient/ocapi/v1/showtimes/by-business-date"
